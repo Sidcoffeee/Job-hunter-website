@@ -7,12 +7,11 @@ This repo holds only the website. The extension's code lives in its own repo.
 ## What's on the page
 
 1. **Hero**: what JobHunter does, with a coded mock of the form assistant (green = from your profile, blue = written by local AI, yellow = left for you).
-2. **The loop**: Find → Score → Fill → Track → Follow up.
-3. **Six tools**: job discovery, match score, form assistant, recruiter email, company research, Applied tracker.
-4. **How filling works**: the colour legend and the order in which answers are found.
-5. **Where it works**: supported forms and job sites.
-6. **Privacy**: no server, no analytics, no paid APIs, no cloud AI.
-7. **Install**, **FAQ** and footer.
+2. **Features**: job search, match score, form filling, recruiter email, company research, application tracker.
+3. **How forms are filled**: the colour legend.
+4. **Supported sites**: forms it fills and job sites it reads.
+5. **Privacy**: where data is kept, what other sites see, permissions.
+6. **Install**, **FAQ** and footer.
 
 ## Files
 

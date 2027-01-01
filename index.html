@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JobHunter: find PM jobs and fill applications, on your own PC</title>
-<meta name="description" content="A free Chrome extension for product-manager job seekers. It finds jobs every day, scores them against your profile, fills application forms and drafts recruiter emails. Everything stays on your machine, and you always press Submit.">
+<title>JobHunter: a Chrome extension that finds PM jobs and fills applications</title>
+<meta name="description" content="A free Chrome extension for product-manager job seekers. It finds jobs every day, scores them against your profile, and fills application forms and recruiter emails. It runs on your computer and never submits anything for you.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -13,46 +13,39 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="JobHunter, home"><img src="assets/logo.svg" alt="">JobHunter</a>
+    <a class="brand" href="#top" aria-label="JobHunter, home"><img src="assets/logo.svg" alt="" width="30" height="30">JobHunter</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="#how">How it works</a>
-      <a href="#tools">Features</a>
+      <a href="#features">Features</a>
       <a href="#privacy">Privacy</a>
       <a href="#faq">FAQ</a>
-      <a class="btn btn-primary btn-sm cut" href="#install">Install free</a>
+      <a class="btn btn-ghost btn-sm" href="#install">Install</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
 
-<!-- Hero -->
 <section class="hero" id="top" aria-labelledby="hero-title">
   <div class="wrap">
     <div>
-      <span class="eyebrow cut"><span class="dot"></span>Free Chrome extension · runs on your PC</span>
-      <h1 id="hero-title">Find PM jobs. Fill the forms. <em>You press Submit.</em></h1>
-      <p class="lede">JobHunter searches job boards every day, scores each role against your profile, fills application forms and drafts recruiter emails. No server, no account, no cloud AI. It stops before Submit, every time.</p>
+      <h1 id="hero-title">PM jobs found, scored and filled in. You just press Submit.</h1>
+      <p class="lede">JobHunter is a free Chrome extension. It searches job boards every day, scores each role against your profile, and fills application forms and recruiter emails from your own details. It runs on your computer and never submits anything for you.</p>
       <div class="cta-row">
-        <a class="btn btn-primary cut" href="#install">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>
-          Install JobHunter
-        </a>
-        <a class="btn btn-ghost" href="#how">See how it works</a>
+        <a class="btn btn-primary cut" href="#install">Install JobHunter</a>
+        <a class="btn btn-ghost" href="#features">See features</a>
       </div>
-      <p class="fine"><span>Free</span><span>No sign-up</span><span>Data stays in your Chrome</span></p>
     </div>
 
-    <div class="mock" role="img" aria-label="JobHunter filling a job application form. Fields from your profile are outlined green, answers written by the local AI are blue, and fields left for you are yellow. A side panel counts them, and the toolbar popup lists new jobs with match scores.">
+    <div class="mock" role="img" aria-label="JobHunter filling a job application form. Fields from your profile are outlined green, answers written by the local AI are blue, and fields left for you are yellow. The toolbar popup lists new jobs with match scores.">
       <div class="browser cut-lg" aria-hidden="true">
         <div class="browser-bar"><i></i><i></i><i></i><span class="url">job-boards.greenhouse.io/acme/jobs/associate-product-manager</span></div>
         <div class="browser-body">
           <div class="form">
-            <h3>Associate Product Manager</h3>
-            <p class="sub">Acme · Gurugram · Hybrid</p>
+            <h3>Associate Product Manager at Acme</h3>
+            <p class="sub">Gurugram, hybrid</p>
             <div class="field"><label>Full name</label><div class="input g">Aanya Sharma</div></div>
             <div class="field"><label>Years of product management experience</label><div class="input g">2</div></div>
             <div class="field"><label>Why do you want to join Acme? (max 100 words)</label><div class="input b tall">I led checkout experiments that cut drop-off at my current company, and Acme's payments work is the next step…</div></div>
@@ -60,19 +53,17 @@
             <span class="submit-ghost">Submit application</span>
           </div>
           <div class="panel">
-            <div class="panel-head"><img src="assets/logo.svg" alt="">Form assistant</div>
-            <div class="counts"><span class="cg">14</span><span class="cb">2</span><span class="cy">1</span></div>
-            <div class="row"><b class="sw-g"></b>Name · profile</div>
-            <div class="row"><b class="sw-g"></b>Resume · attached</div>
-            <div class="row"><b class="sw-b"></b>Why Acme · local AI</div>
-            <div class="row"><b class="sw-y"></b>Expected CTC · yours</div>
-            <div class="note">Read it through. Submit is yours.</div>
+            <div class="panel-head"><img src="assets/logo.svg" alt="" width="16" height="16">Form assistant</div>
+            <div class="row"><b class="sw-g"></b><span>Name</span><em>Profile</em></div>
+            <div class="row"><b class="sw-g"></b><span>Resume</span><em>Attached</em></div>
+            <div class="row"><b class="sw-b"></b><span>Why Acme</span><em>Local AI</em></div>
+            <div class="row"><b class="sw-y"></b><span>Expected CTC</span><em>Yours</em></div>
           </div>
         </div>
       </div>
       <div class="popup cut" aria-hidden="true">
         <div class="k">New today</div>
-        <div class="job"><span>APM · Fintech co.</span><span class="score">86</span></div>
+        <div class="job"><span>APM, fintech</span><span class="score">86</span></div>
         <div class="job"><span>Product Associate</span><span class="score">74</span></div>
         <div class="job"><span>PM, Growth</span><span class="score">68</span></div>
       </div>
@@ -80,258 +71,129 @@
   </div>
 </section>
 
-<!-- 01 Loop -->
-<section class="alt" id="how" aria-labelledby="loop-title">
+<section class="alt" id="features" aria-labelledby="features-title">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="num">01 · THE LOOP</span>
-      <h2 id="loop-title">One job search, from first find to follow-up.</h2>
-      <p class="sec-lede">Each step feeds the next. A job found in the morning is scored, filled, tracked and reminded about, in one place.</p>
-    </div>
-    <ol class="loop">
-      <li><h3>Find</h3><p>A daily search across company job boards, feeds, Google and the job sites you browse.</p></li>
-      <li><h3>Score</h3><p>Every job gets a 0–100 score with its reasons. Wrong city or too senior is dropped.</p></li>
-      <li><h3>Fill</h3><p>Forms are filled from your profile. Each field is marked with where its answer came from.</p></li>
-      <li><h3>Track</h3><p>Applications move to Applied by themselves when the site confirms they were sent.</p></li>
-      <li><h3>Follow up</h3><p>Seven days later it tells you who to write to and copies a ready message.</p></li>
-    </ol>
-  </div>
-</section>
-
-<!-- 02 Tools -->
-<section id="tools" aria-labelledby="tools-title">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="num">02 · THE TOOLS</span>
-      <h2 id="tools-title">Six tools that share one profile.</h2>
-      <p class="sec-lede">Import your facts, resume and email template once. Every tool works from them.</p>
-    </div>
+    <h2 id="features-title">Features</h2>
     <div class="tools">
       <article class="tool cut-lg">
-        <div class="icon cut" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div>
-        <span class="tn">01</span>
-        <h3>Job discovery</h3>
-        <p class="promise">New PM roles every day, without opening twenty tabs.</p>
+        <h3>Job search</h3>
         <ul>
-          <li>Reads public job boards of 48 verified companies on Greenhouse, Lever, Ashby, Workable and SmartRecruiters</li>
-          <li>Also HN "Who is hiring", remote feeds and your saved Google searches</li>
-          <li>Keeps only your roles, experience range and cities. Delhi NCR by default</li>
+          <li>Runs every day across 48 company job boards, HN "Who is hiring", remote feeds and your saved Google searches</li>
+          <li>Keeps only your roles, experience range and cities</li>
         </ul>
       </article>
       <article class="tool cut-lg">
-        <div class="icon cut" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
-        <span class="tn">02</span>
         <h3>Match score</h3>
-        <p class="promise">Know which jobs are worth your evening.</p>
         <ul>
-          <li>Role, experience, skills, industry, location and level, scored without AI</li>
-          <li>"Why this score" on every job, so you can check it</li>
-          <li>Shows your best stories for that job</li>
+          <li>Scores each job 0–100 on role, experience, skills, industry, location and level</li>
+          <li>Shows the reasons behind every score</li>
         </ul>
       </article>
       <article class="tool cut-lg">
-        <div class="icon cut" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
-        <span class="tn">03</span>
-        <h3>Form assistant</h3>
-        <p class="promise">Fill an application with Alt+Shift+F.</p>
+        <h3>Form filling</h3>
         <ul>
-          <li>Google Forms, Greenhouse, Lever, Ashby, Workable and most other forms, resume attached</li>
-          <li>Sensitive questions like CTC and notice period come only from your profile</li>
-          <li>Saves your typed answers and reuses them on the next form</li>
+          <li>Fills the form and attaches your resume when you press Alt+Shift+F</li>
+          <li>Saves answers you type and reuses them on the next form</li>
         </ul>
       </article>
       <article class="tool cut-lg">
-        <div class="icon cut" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg></div>
-        <span class="tn">04</span>
         <h3>Recruiter email</h3>
-        <p class="promise">Turn a hiring post into a draft email.</p>
         <ul>
-          <li>Picks up the address and first name from the post you're reading</li>
-          <li>Fills your template, with a "why I fit" paragraph from your own facts</li>
-          <li>You copy it and send it yourself. Gmail is never opened for you</li>
+          <li>Drafts an email from a hiring post, with the recruiter's address and name filled in</li>
+          <li>You copy it and send it yourself</li>
         </ul>
       </article>
       <article class="tool cut-lg">
-        <div class="icon cut" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div>
-        <span class="tn">05</span>
         <h3>Company research</h3>
-        <p class="promise">A one-page brief on any company.</p>
         <ul>
-          <li>What it does, hiring cities, size, reviews and recruiters, each with its source</li>
-          <li>A "worth joining" score out of 10</li>
-          <li>Recruiter emails only when found. Never guessed</li>
+          <li>What the company does, where it hires, size, reviews and recruiters, each with its source</li>
+          <li>Recruiter emails only when found, never guessed</li>
         </ul>
       </article>
       <article class="tool cut-lg">
-        <div class="icon cut" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l5 5L20 6"/></svg></div>
-        <span class="tn">06</span>
-        <h3>Applied tracker</h3>
-        <p class="promise">Every application in one row, with a follow-up date.</p>
+        <h3>Application tracker</h3>
         <ul>
-          <li>Status, channel, interview date and notes, edited like a spreadsheet</li>
-          <li>Follow-up reminder 7 days after you apply</li>
-          <li>Export to CSV or a full backup file</li>
+          <li>Moves a job to Applied when the site confirms it was sent</li>
+          <li>Reminds you to follow up after 7 days</li>
         </ul>
       </article>
     </div>
   </div>
 </section>
 
-<!-- Colours -->
 <section class="dark" aria-labelledby="colours-title">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="num">HOW FILLING WORKS</span>
-      <h2 id="colours-title">You always know where an answer came from.</h2>
-      <p class="sec-lede">Every field gets a coloured outline, and a side panel lists them all. Click a row to jump to the field.</p>
-    </div>
+    <h2 id="colours-title">How forms are filled</h2>
     <div class="legend">
-      <div class="leg cut"><div class="bar sw-g"></div><h3>Green</h3><p>From your profile or an answer you saved. Name, experience, skills, links, education.</p></div>
-      <div class="leg cut"><div class="bar sw-b"></div><h3>Blue</h3><p>Written by the AI on your PC for open questions. Read it before you submit.</p></div>
-      <div class="leg cut"><div class="bar sw-y"></div><h3>Yellow</h3><p>Left for you: anything your profile doesn't answer, and every consent box.</p></div>
+      <div class="leg"><div class="bar sw-g"></div><h3>Green</h3><p>From your profile or an answer you saved</p></div>
+      <div class="leg"><div class="bar sw-b"></div><h3>Blue</h3><p>Written by the AI on your computer. Read it before you submit.</p></div>
+      <div class="leg"><div class="bar sw-y"></div><h3>Yellow</h3><p>Left for you, including CTC, notice period and consent boxes when your profile doesn't answer them</p></div>
     </div>
-    <ol class="steps-6" aria-label="Order in which answers are found">
-      <li><strong>Profile rules.</strong> Name, contact, experience, "2+ years of SQL?"-style yes/no questions.</li>
-      <li><strong>Sensitive questions.</strong> CTC, notice period, gender, relocation: profile only, never sent to AI.</li>
-      <li><strong>Your answer bank.</strong> Answers you typed on earlier forms.</li>
-      <li><strong>AI picks an option.</strong> Only from the form's own list of choices.</li>
-      <li><strong>AI writes a short answer.</strong> Within the form's word limit, numbers checked against your profile.</li>
-      <li><strong>Otherwise yellow.</strong> Nothing is made up to fill a gap.</li>
-    </ol>
   </div>
 </section>
 
-<!-- 03 Where -->
-<section id="where" aria-labelledby="where-title">
+<section id="sites" aria-labelledby="sites-title">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="num">03 · WHERE IT WORKS</span>
-      <h2 id="where-title">The forms you apply through, the sites you already use.</h2>
-    </div>
+    <h2 id="sites-title">Supported sites</h2>
     <div class="where">
-      <div class="box cut-lg">
+      <div>
         <h3>Forms it fills</h3>
-        <p>Open the form, press the toolbar button or Alt+Shift+F.</p>
         <ul class="chips">
-          <li class="ok">Google Forms</li><li class="ok">Greenhouse</li><li class="ok">Lever</li><li class="ok">Ashby</li><li class="ok">Workable</li><li class="ok">Any other form page</li><li>LinkedIn Easy Apply: answers to copy</li><li class="no">Workday</li>
+          <li>Google Forms</li><li>Greenhouse</li><li>Lever</li><li>Ashby</li><li>Workable</li><li>Most other form pages</li><li>LinkedIn Easy Apply (answers to copy)</li><li class="no">Workday (not supported)</li>
         </ul>
-        <p class="small">On LinkedIn it shows your answers in a side panel for you to copy or type in with a click. It never clicks Next or Submit.</p>
       </div>
-      <div class="box cut-lg">
-        <h3>Job sites it reads as you browse</h3>
-        <p>These sites have no public feed, so JobHunter saves matching jobs from pages you open.</p>
+      <div>
+        <h3>Job sites it reads while you browse</h3>
         <ul class="chips">
-          <li class="ok">Naukri</li><li class="ok">Instahyre</li><li class="ok">Wellfound</li><li class="ok">Hirist</li><li class="ok">IIMjobs</li><li class="ok">Indeed</li><li class="ok">Internshala</li><li class="ok">Cutshort</li><li class="ok">Foundit</li>
+          <li>Naukri</li><li>Instahyre</li><li>Wellfound</li><li>Hirist</li><li>IIMjobs</li><li>Indeed</li><li>Internshala</li><li>Cutshort</li><li>Foundit</li>
         </ul>
-        <p class="small">Press Apply and the job is saved. When the site confirms it was sent, it moves to Applied. Each site is off until you turn it on.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 04 Privacy -->
 <section class="alt" id="privacy" aria-labelledby="privacy-title">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="num">04 · PRIVACY</span>
-      <h2 id="privacy-title">Nothing phones home.</h2>
-      <p class="sec-lede">Your profile, resume and applications are stored in your own Chrome profile. There is nobody else's server to send them to.</p>
-    </div>
-    <div class="privacy">
-      <div>
-        <div class="nots">
-          <div class="not cut"><strong>0</strong><span>servers</span></div>
-          <div class="not cut"><strong>0</strong><span>analytics or tracking</span></div>
-          <div class="not cut"><strong>0</strong><span>paid APIs</span></div>
-          <div class="not cut"><strong>0</strong><span>cloud AI calls</span></div>
-        </div>
-        <h3 style="font-size:22px;margin:36px 0 14px">The AI runs on your PC</h3>
-        <div class="ai">
-          <div><b>Gemini Nano</b><span>Built into Chrome 138+. The default.</span></div>
-          <div><b>Ollama</b><span>A small open model you install yourself.</span></div>
-          <div><b>None</b><span>Rules only. Everything still works, just fewer written answers.</span></div>
-        </div>
-      </div>
-      <div class="seen">
-        <h3>What other sites do see</h3>
-        <ul>
-          <li><b>The form you apply through</b>, with what you chose to submit.</li>
-          <li><b>Google</b>, your saved searches and the company names you research, run in tabs of your own Chrome.</li>
-          <li><b>Job boards</b>, requests for their public job lists. At most one a second, no cookies.</li>
-        </ul>
-        <h3>Permissions, asked one at a time</h3>
-        <ul>
-          <li>No site access is granted at install. Each source asks Chrome for just its own site when you turn it on.</li>
-          <li>The form assistant runs only in the tab where you pressed Fill.</li>
-          <li>Your data is stored unencrypted in your Chrome profile on this device. Back it up to one file any time.</li>
-        </ul>
-      </div>
-    </div>
+    <h2 id="privacy-title">Privacy</h2>
+    <dl class="facts">
+      <div><dt>Where your data is kept</dt><dd>In your Chrome profile on this computer, unencrypted. There is no server, no analytics and no cloud AI.</dd></div>
+      <div><dt>What other sites see</dt><dd>The form you apply through. Google sees your saved searches and the companies you research. Job boards get requests for their public job lists.</dd></div>
+      <div><dt>Permissions</dt><dd>None at install. Each job source asks Chrome for access to its own site when you turn it on.</dd></div>
+    </dl>
   </div>
 </section>
 
-<!-- 05 Install -->
 <section id="install" aria-labelledby="install-title">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="num">05 · GET STARTED</span>
-      <h2 id="install-title">Set up in about ten minutes.</h2>
-    </div>
+    <h2 id="install-title">Install</h2>
     <div class="install">
-      <ol>
-        <li><h3>Install the extension</h3><p>Add it from the Chrome Web Store. Settings open by themselves the first time.</p></li>
-        <li><h3>Import your profile</h3><p>Your facts, your resume PDF and your recruiter email template. Missing sensitive values stay blank and are highlighted yellow on forms.</p></li>
-        <li><h3>Pick your roles and cities</h3><p>APM and PM titles, 1–3 years and Delhi NCR are the defaults. Add Remote or all of India in one click.</p></li>
-        <li><h3>Turn on sources</h3><p>Choose which job boards and sites to search, and whether to run every day or only when you press Find jobs now.</p></li>
-      </ol>
+      <div class="placeholder cut">
+        <b>[PLACEHOLDER: Chrome Web Store link]</b>
+        <p>Replace this box with an "Add to Chrome" button once JobHunter is listed.</p>
+      </div>
       <div>
-        <div class="placeholder cut">
-          <b>[PLACEHOLDER: Chrome Web Store link]</b>
-          <p>JobHunter isn't on the Chrome Web Store yet. Replace this box with the store link and an "Add to Chrome" button once it's listed.</p>
-          <a class="btn btn-primary cut store-btn" href="#" aria-disabled="true" tabindex="-1">Add to Chrome</a>
-        </div>
-        <div class="box cut-lg" style="margin-top:20px">
-          <h3>Until then: load it yourself</h3>
-          <p>Needs Node 20+ and the source code.</p>
-          <ol style="margin:0;color:var(--ink-2);font-size:15px">
-            <li>Run <code>npm install</code> then <code>npm run build</code></li>
-            <li>Open <code>chrome://extensions</code> and turn on Developer mode</li>
-            <li>Click Load unpacked and choose the <code>dist</code> folder</li>
-          </ol>
-          <p class="small">[PLACEHOLDER: link to source code]</p>
-        </div>
+        <h3>Load it from source</h3>
+        <ol class="steps">
+          <li>Run <code>npm install</code> and <code>npm run build</code> (needs Node 20+)</li>
+          <li>Open <code>chrome://extensions</code> and turn on Developer mode</li>
+          <li>Click Load unpacked and choose the <code>dist</code> folder</li>
+          <li>In the settings that open, import your profile and resume</li>
+        </ol>
+        <p class="small">[PLACEHOLDER: link to source code]</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 06 FAQ -->
 <section class="alt" id="faq" aria-labelledby="faq-title">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="num">06 · FAQ</span>
-      <h2 id="faq-title">Questions</h2>
-    </div>
+    <h2 id="faq-title">FAQ</h2>
     <div class="faq">
-      <details><summary>Does it cost anything?</summary><p>No. There's no account, no paid plan and no paid API behind it. The AI runs on your own computer.</p></details>
-      <details><summary>Will it apply to jobs for me?</summary><p>No. It fills fields and drafts emails, then stops. You read the form and press Submit, and you send every email yourself. A job is only counted as applied when the site confirms it, or when you say so.</p></details>
-      <details><summary>Is it safe to use with LinkedIn?</summary><p>LinkedIn doesn't allow extensions that automate activity, and using one can put your account at risk. So on Easy Apply JobHunter only shows your answers in a side panel for you to copy. Reading jobs from LinkedIn pages is off by default and warns you before you turn it on.</p></details>
-      <details><summary>Which AI does it use?</summary><p>Gemini Nano, built into recent Chrome on computers that meet Google's requirements, or Ollama if you install it. You can also turn AI off and use rules only. Your CTC, notice period and other sensitive answers never go to the AI, even the local one.</p></details>
-      <details><summary>Where is my data kept?</summary><p>In your Chrome profile on this device, unencrypted. Nothing is uploaded. You can export everything to one backup file and import it again later.</p></details>
-      <details><summary>I'm not in Delhi NCR, or not a PM. Can I use it?</summary><p>Delhi NCR and PM titles up to three years are the defaults, because it was built for one PM job seeker in India. You can add cities, Remote or all of India in Settings. Other roles would need changes to the title rules.</p></details>
-      <details><summary>Does it work on Workday?</summary><p>No, Workday forms are skipped on purpose. Forms embedded inside another site's frame also can't be read: open the form's own link instead.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- Closing -->
-<section class="dark closing" aria-labelledby="closing-title">
-  <div class="wrap">
-    <h2 id="closing-title">Spend your time on the interview, not the form.</h2>
-    <p>Free, private, and it never presses Submit for you.</p>
-    <div class="cta-row" style="margin-top:32px">
-      <a class="btn btn-primary cut" href="#install">Install JobHunter</a>
-      <a class="btn btn-ghost" href="#faq">Read the FAQ</a>
+      <details><summary>Does it cost anything?</summary><p>No. There's no account, no paid plan and no paid API.</p></details>
+      <details><summary>Will it apply to jobs for me?</summary><p>No. It fills fields and drafts emails, then stops. You press Submit and send every email yourself.</p></details>
+      <details><summary>Is it safe to use with LinkedIn?</summary><p>LinkedIn doesn't allow extensions that automate activity, and using one can put your account at risk. On Easy Apply, JobHunter only shows your answers in a side panel for you to copy. Reading jobs from LinkedIn is off by default.</p></details>
+      <details><summary>Which AI does it use?</summary><p>Gemini Nano, built into Chrome 138+, or Ollama if you install it. You can also turn AI off. CTC, notice period and other sensitive answers are never sent to the AI.</p></details>
+      <details><summary>Can I use it outside Delhi NCR or for other roles?</summary><p>Delhi NCR and PM roles up to three years are the defaults. You can add cities, Remote or all of India in settings. Other roles need changes to the title rules.</p></details>
     </div>
   </div>
 </section>
@@ -340,11 +202,8 @@
 
 <footer>
   <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/logo.svg" alt="">JobHunter</a>
-    <p>A Chrome extension for PM job seekers. Everything stays on your machine.</p>
+    <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="30" height="30">JobHunter</a>
     <nav aria-label="Footer">
-      <a href="#privacy">Privacy</a>
-      <a href="#faq">FAQ</a>
       <a href="#install">[PLACEHOLDER: Web Store]</a>
       <a href="#install">[PLACEHOLDER: GitHub]</a>
       <a href="#top">[PLACEHOLDER: Contact]</a>
@@ -355,16 +214,10 @@
 <script>
   const btn = document.querySelector('.menu-btn');
   const nav = document.getElementById('nav');
-  btn.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    btn.setAttribute('aria-expanded', open);
-  });
-  nav.addEventListener('click', e => {
-    if (e.target.closest('a')) { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
-  });
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && nav.classList.contains('open')) { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); btn.focus(); }
-  });
+  const close = () => { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); };
+  btn.addEventListener('click', () => btn.setAttribute('aria-expanded', nav.classList.toggle('open')));
+  nav.addEventListener('click', e => { if (e.target.closest('a')) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { close(); btn.focus(); } });
 </script>
 </body>
 </html>
