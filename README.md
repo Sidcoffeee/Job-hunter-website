@@ -7,11 +7,12 @@ This repo holds only the website. The extension's code lives in its own repo.
 ## What's on the page
 
 1. **Hero**: what JobHunter does, with a coded mock of the form assistant (green = from your profile, blue = written by local AI, yellow = left for you).
-2. **Features**: job search, match score, form filling, recruiter email, company research, application tracker.
-3. **How forms are filled**: the colour legend.
-4. **Supported sites**: forms it fills and job sites it reads.
-5. **Privacy**: where data is kept, what other sites see, permissions.
-6. **Install**, **FAQ** and footer.
+2. **How it works**: Find, Score, Fill, Track, Follow up.
+3. **Features**: job search, match score, form filling, recruiter email, company research, application tracker.
+4. **How forms are filled**: the colour legend and where answers come from.
+5. **Supported sites**: forms it fills and job sites it reads, with their logos.
+6. **Privacy**: what stays on your computer, the local AI options, what sites see, permissions.
+7. **Install**, **FAQ**, closing call to action and footer.
 
 ## Files
 
@@ -19,7 +20,7 @@ This repo holds only the website. The extension's code lives in its own repo.
 |---|---|
 | `index.html` | The whole page |
 | `styles.css` | All styles (off-white, one teal accent, cut corners from the logo) |
-| `assets/` | Logo and favicon |
+| `assets/` | Logo, favicon, and `logos/` with the site icons shown under Supported sites |
 | `PROMPT.md` | The brief the page was built from |
 
 Plain HTML and CSS, no framework and no build step.
